@@ -1,24 +1,40 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import Header from "./components/header";
+import HotDeals from "./components/HotDeals";
+import FarmFresh from "./components/FarmFresh";
+import Footer from "./components/Footer";
 
 function App() {
+  const [searchText, setSearchText] = useState("");
+  const [cart, setCart] = useState({});
+
+  const cartCount = Object.values(cart).reduce(
+    (total, qty) => total + qty,
+    0
+  );
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Header
+        cartCount={cartCount}
+        searchText={searchText}
+        setSearchText={setSearchText}
+      />
+
+      <HotDeals
+        cart={cart}
+        setCart={setCart}
+        searchText={searchText}
+      />
+
+      <FarmFresh
+        cart={cart}
+        setCart={setCart}
+        searchText={searchText}
+      />
+
+      <Footer />
+    </>
   );
 }
 

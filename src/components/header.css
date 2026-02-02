@@ -1,0 +1,269 @@
+
+
+
+.header-container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.header-flex-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.header-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 24px;
+}
+
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.logo-text {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #FC8019;
+  letter-spacing: -0.5px;
+}
+
+
+.location-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  min-width: 220px;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+}
+
+.location-button:hover {
+  background-color: #f5f5f5;
+  border-color: #e9e9eb;
+}
+
+.location-content {
+  flex: 1;
+}
+
+.location-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #282c3f;
+  margin-bottom: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.location-subtitle {
+  font-size: 13px;
+  color: #686b78;
+  line-height: 1.2;
+}
+
+/* Spacer */
+.header-spacer {
+  flex: 1;
+}
+
+/* Right Section */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-shrink: 0;
+}
+
+/* Action Buttons */
+.action-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #3d4152;
+  transition: color 0.2s;
+  font-family: inherit;
+}
+
+.action-button:hover {
+  color: #FC8019;
+}
+
+/* Cart Button */
+.cart-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #3d4152;
+  transition: color 0.2s;
+  font-family: inherit;
+}
+
+.cart-button:hover {
+  color: #FC8019;
+}
+
+/* Bottom Border */
+.header-border {
+  height: 1px;
+  background-color: #e9e9eb;
+  width: 100%;
+}
+
+/* Location Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 32px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.modal-title {
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #282c3f;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #e9e9eb;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  outline: none;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.modal-input:focus {
+  border-color: #FC8019;
+}
+
+.modal-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #FC8019;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-family: inherit;
+}
+
+.modal-button:hover {
+  background-color: #e67415;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-content {
+    gap: 12px;
+  }
+
+  .location-button {
+    min-width: 150px;
+  }
+
+  .location-title {
+    font-size: 12px;
+  }
+
+  .location-subtitle {
+    font-size: 11px;
+  }
+
+  .header-actions {
+    gap: 16px;
+  }
+
+  .action-button span,
+  .cart-button span {
+    display: none;
+  }
+}
+.cart-button {
+  position: relative;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background-color: #60b246; /* Instamart green */
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 50%;
+  min-width: 18px;
+  text-align: center;
+}

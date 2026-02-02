@@ -1,0 +1,119 @@
+.farmfresh {
+    background: #fff;
+    padding: 24px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .farmfresh-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .farmfresh-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #282c3f;
+  }
+  
+  .see-all {
+    color: #fc8019;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .farmfresh-list {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+  
+  .farmfresh-list::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Reusing card style */
+  .product-card {
+    min-width: 150px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+    padding-bottom: 8px;
+  }
+  
+  
+  .image-wrapper {
+    width: 100%;
+    height: 140px;          /* adjust if needed */
+    border-radius: 12px;
+    overflow: hidden;       /* VERY IMPORTANT */
+    position: relative;
+  }
+  
+  
+  .image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      /* 🔥 THIS IS THE KEY */
+    display: block;
+  }
+  
+  
+  
+  .product-info {
+    padding: 10px;
+  }
+  
+  .name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #282c3f;
+  }
+  
+  .qty {
+    font-size: 12px;
+    color: #686b78;
+    margin-top: 2px;
+  }
+  
+  .price {
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 4px;
+  }
+ 
+  .qty-control {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #60b246;
+    border-radius: 6px;
+    padding: 2px 6px;
+  }
+  
+  .qty-control button {
+    border: none;
+    background: none;
+    color: #60b246;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .add-btn {
+    border: 1px solid #60b246;
+    background: #fff;
+    color: #60b246;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+  
+ 
+  
+  
+  
